@@ -1,0 +1,235 @@
+{
+  "competition": "btc-race-24h-20261201-1800",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "C:\\AI\\GenericAgent\\temp\\projects\\makefun-4ba9c5ee\\bounty_tasks\\btc-race-24h-20261201-1800-work\\btc-race-24h-20261201-1800-entry",
+    "commit": "worktree@305989dc3f64",
+    "source": "worktree",
+    "dirty": false,
+    "snapshot_sha256": "f6b3c3d656b586c30b31131cbb69bba0341bb3e78bb170faa38acdc3e09a4a31"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "bars-replay/v1",
+      "version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.22.2"
+    },
+    "scorer_version": "scorer@4e30ec5fea11a680ff1fc5d0b8beba22530273036163a8622acf417e17e30461",
+    "image_digest": null,
+    "dataset_sha256": "93c3a2c82e875ba479b9993b1a227de715f78d4d63c3eeaeb6643dd500b4ea4d",
+    "action_log_sha256": "5842149169cd392500362ec8af70e9e405f7fa0e9e94bb7766a570eac2a0c1b0",
+    "seed": "3085207257362906057",
+    "performance": {
+      "kind": "bars-replay/v1",
+      "metrics": {
+        "net_pnl_quote_units": "31148150",
+        "return": "0.031148150",
+        "sharpe": "0.041607462",
+        "sortino": "0.068648315",
+        "max_drawdown": "0.013324847",
+        "win_rate": "1.000000000",
+        "trades": 4,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1635577",
+        "exposure": "0.641666666",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "31148150",
+            "trades": 4,
+            "fees_quote_units": "1635577"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "3085207257362906057",
+          "low_quote_units": "31148150",
+          "high_quote_units": "31148150"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "7587339"
+          },
+          {
+            "block": 4,
+            "pnl_quote_units": "5638895"
+          },
+          {
+            "block": 5,
+            "pnl_quote_units": "4756132"
+          },
+          {
+            "block": 6,
+            "pnl_quote_units": "-1617692"
+          },
+          {
+            "block": 7,
+            "pnl_quote_units": "-1479278"
+          },
+          {
+            "block": 8,
+            "pnl_quote_units": "13312040"
+          },
+          {
+            "block": 9,
+            "pnl_quote_units": "6180859"
+          },
+          {
+            "block": 10,
+            "pnl_quote_units": "-119393"
+          },
+          {
+            "block": 11,
+            "pnl_quote_units": "-1912249"
+          },
+          {
+            "block": 12,
+            "pnl_quote_units": "-3863864"
+          },
+          {
+            "block": 13,
+            "pnl_quote_units": "-1909531"
+          },
+          {
+            "block": 14,
+            "pnl_quote_units": "3415921"
+          },
+          {
+            "block": 15,
+            "pnl_quote_units": "1371910"
+          },
+          {
+            "block": 16,
+            "pnl_quote_units": "5781765"
+          },
+          {
+            "block": 17,
+            "pnl_quote_units": "-1084314"
+          },
+          {
+            "block": 18,
+            "pnl_quote_units": "-535211"
+          },
+          {
+            "block": 19,
+            "pnl_quote_units": "-4375179"
+          },
+          {
+            "block": 20,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 21,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 22,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 23,
+            "pnl_quote_units": "0"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "29501967"
+        },
+        "constraints": {
+          "min_trades": 1,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "93c3a2c82e875ba479b9993b1a227de715f78d4d63c3eeaeb6643dd500b4ea4d"
+        }
+      }
+    },
+    "cost": {
+      "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 11,
+      "lines_total": 540,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 540,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "coverage_below_gate",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "7829dcd6099ef70783fdeedba00bd6d0ed7a7d481fa44e7ff479cd0cef8b32b2",
+  "action_log_sha256": "5842149169cd392500362ec8af70e9e405f7fa0e9e94bb7766a570eac2a0c1b0",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v22.22.2. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "(node:2236) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/ADMINI%7E1/AppData/Local/Temp/makefun-grade-oF734q/work/exec-0lAp9V/bot/main.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to C:\\Users\\ADMINI~1\\package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n",
+  "quote_scale": 6
+}
